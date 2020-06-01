@@ -10,7 +10,7 @@ Steps to set up the Service:
 
 1. Download the Prebuild Server Package from here: https://github.com/OpenHistoricalDataMap/DowloadWebService/tree/master/Server
 2. extract the Package and move 
-_**###"all"**_
+_**# all**_
 the given Files in the location of your choosing ( this is where the service will dump all it's Data for now )
 3. run the bash script `osm2map.sh` for the installation of "osmosis" and the "mapwriter plugin"
 ( if you want to know more about that : https://wiki.openstreetmap.org/wiki/Osmosis/Quick_Install_(Windows))
