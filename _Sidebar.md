@@ -1,11 +1,11 @@
 ### currently working on
 
-* set-Up Guide ✔️ 
-* init.txt Guide ✔️ 
-* run as Deamon 🏁 
-* Documentation :world_map: 
+* set-Up Guide :green_circle: 
+* init.txt Guide :green_circle:  
+* run as Deamon :red_circle:  
+* Documentation :large_blue_circle:  
 ### next things 
 
-* fixing OHDMConverter 🏁
-* adding proper ID System 🏁
+* fixing OHDMConverter :yellow_circle: 
+* adding proper ID System :yellow_circle: 
 
