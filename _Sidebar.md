@@ -3,7 +3,7 @@
 * set-Up Guide ✔️ 
 * init.txt Guide ✔️ 
 * run as Deamon 🏁 
-* Documentation ☑️ 
+* Documentation :world_map: 
 ### next things 
 
 * fixing OHDMConverter 🏁
