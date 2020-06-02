@@ -1,21 +1,19 @@
 How to use the init.txt
 
-`
-// '[init]' says this is an init file, 
-// just so it doesn't read an random file out of nothing
-// 
-// Standart config
-// 'variable' 'name' = 'value'
-// '//' Comment
+The init.txt is quite easy to understand.
 
-[init]
-logDefaultDir = ./log
-mapsDefaultDir = ./maps
-ftpDefaultDir = ./ftp
+On the first Line, we add `[init]`, so the Service actually knows it's a init File
 
-webPort = 5001
-ftpPort = 5000
+then we can just type away :
+variablename = value
 
-standardUserName = username
-standardUserPassword = password
-`
+implemented for now (30.05.2020) : 
+* logDefaultDir - the Path where the logs are saved 
+* mapsDefaultDir - the Path where the maps will be saved
+* ftpDefaultDir - the Path where the ftp poperties will be saved
+
+* webPort - port where the web Service will be opened
+* ftpPort - port where the ftp Service will be opened
+
+* standardUserName - username for the ftp access 
+* standardUserPassword - password for the ftp access
