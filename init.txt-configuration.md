@@ -1,6 +1,7 @@
-How to use the init.txt
-
+### How to use the init.txt
+(Info : You will need the config file!!) 
 The init.txt is quite easy to understand.
+It's a Configuration File for the Service, which will be read when the service starts. 
 
 On the first Line, we add `[init]`, so the Service actually knows it's a init File
 
