@@ -1,7 +1,7 @@
 ### Convert .osm to .map-files
 
 We're using osmosis with the mapsforge-map-writer-plugin to convert .osm maps to .map.
-In order to use osmosis, just execute /osm2map/osm2map.sh as sudo.
+In order to use osmosis, just execute /Server/osm2map.sh as sudo.
 The following code-block shows a successful execution:
 
 `user@host:~$ sudo bash osm2map.sh `
