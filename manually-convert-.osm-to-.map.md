@@ -13,7 +13,7 @@ The following code-block shows a successful execution:
 `...`
 
 `Download and build successful finished.`
-  
+
 `osmosis usage:`
     `/opt/osmosis/bin/osmosis --rx file=path-to-osm-file.osm --mw file=destination-path-map-file.map`
 
