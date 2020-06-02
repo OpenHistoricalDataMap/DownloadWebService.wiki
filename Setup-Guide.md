@@ -1,6 +1,6 @@
-_
+
 DISCLAIMER : This Guide is build to show how to set-up the Service on an Debian based Linux-Distribution. It has to be Linux, since some tools used by the service are currently not available for Windows. Once there is a way, I'll update this Guide. ^^
-_
+
 
 Before Setup:
 * make sure you have openjdk-11 installed (of course, later versions work fine too, but it's at least this)
