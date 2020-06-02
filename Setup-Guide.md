@@ -13,7 +13,7 @@ Steps to set up the Service:
 _**all**_
 the given Files in the location of your choosing ( this is where the service will dump all it's Data for now )
 3. run the bash script `osm2map.sh` for the installation of "osmosis" and the "mapwriter plugin"
-( if you want to know more about that : https://wiki.openstreetmap.org/wiki/Osmosis/Quick_Install_(Windows))
+( if you want to know more about that : https://wiki.openstreetmap.org/wiki/Osmosis)
 this will assure us that the service will later actually use the right tool
 4. configure the init.txt to your liking ( more on that on the wiki page : init.txt configuration)
 5. now run the runner.jar - the files and directories needed will be created and the service should run now
