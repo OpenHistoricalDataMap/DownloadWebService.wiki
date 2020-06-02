@@ -1,6 +1,7 @@
 How to use the init.txt
 
-`// '[init]' says this is an init file, 
+`
+// '[init]' says this is an init file, 
 // just so it doesn't read an random file out of nothing
 // 
 // Standart config
@@ -16,4 +17,5 @@ webPort = 5001
 ftpPort = 5000
 
 standardUserName = username
-standardUserPassword = password`
+standardUserPassword = password
+`
