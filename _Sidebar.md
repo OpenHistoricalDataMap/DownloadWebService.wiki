@@ -1,11 +1,11 @@
 ### currently working on
 
-* set-Up Guide :green_circle: 
-* init.txt Guide :green_circle:  
-* run as Deamon :red_circle:  
-* Documentation :large_blue_circle:  
+* set-Up Guide :heavy_check_mark:  
+* init.txt Guide :heavy_check_mark:   
+* run as Deamon :checkered_flag:   
+* Documentation :receipt:   
 ### next things 
 
-* fixing OHDMConverter :yellow_circle: 
-* adding proper ID System :yellow_circle: 
+* fixing OHDMConverter :checkered_flag:  
+* adding proper ID System :checkered_flag:  
 
