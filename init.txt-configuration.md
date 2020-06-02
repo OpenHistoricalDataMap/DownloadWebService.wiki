@@ -17,3 +17,8 @@ implemented for now (30.05.2020) :
 
 * standardUserName - username for the ftp access 
 * standardUserPassword - password for the ftp access
+
+***
+
+If you want to know more: 
+`https://github.com/OpenHistoricalDataMap/DowloadWebService/blob/master/src/java/Server/StaticVariables.java`
