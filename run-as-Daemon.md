@@ -30,7 +30,7 @@ WantedBy=multi-user.target                                             # sets th
 6. `sudo systemctl enable ohdm_download.service`
 7. `sudo sudo systemctl daemon-reload`
 8. go into your Service package
-9. `touch startServer.sh`
+9. create a new File by using `touch startServer.sh`
 10. use your favourite file editor to edit the just created File
 11. add the Lines :
 ```
