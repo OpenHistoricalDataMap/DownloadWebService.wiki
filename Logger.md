@@ -34,3 +34,4 @@ A Log File is ALWAYS and ONLY created in the "current-Day-Directory". A new Log 
 
 A Log File Name should look somewhat similar to this :
 `LOG[09-55-01 MESZ].txt`
+(LOG[Time on which the File was created + used Timezone].txt
