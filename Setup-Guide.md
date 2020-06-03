@@ -1,5 +1,6 @@
 
-DISCLAIMER : This Guide is build to show how to set-up the Service on an Debian based Linux-Distribution. It has to be Linux, since some tools used by the service are currently not available for Windows. Once there is a way, I'll update this Guide. ^^
+DISCLAIMER : This Guide is build to show how to set-up the Service on an Debian based Linux-Distribution. It has to be Linux, since some tools used by the service are currently not available for Windows. 
+(Once there is a way, I'll update this Guide. ^^)
 
 
 Before Setup:
@@ -8,17 +9,21 @@ Before Setup:
 
 Steps to set up the Service:
 
-1. Download the Prebuild Server Package from here: https://github.com/OpenHistoricalDataMap/DowloadWebService/tree/master/Server
+1. Download the Prebuild Server Package from here: https://github.com/OpenHistoricalDataMap/DowloadWebService/blob/master/Server/pre_build_Server.rar
 2. extract the Package and move 
 _**all**_
 the given Files in the location of your choosing ( this is where the service will dump all it's Data for now )
 3. run the bash script `osm2map.sh` for the installation of "osmosis" and the "mapwriter plugin"
+(since this script installs packages on your system, you need to run it with the prefix "sudo")
 ( if you want to know more about that : https://wiki.openstreetmap.org/wiki/Osmosis)
-this will assure us that the service will later actually use the right tool
-4. configure the init.txt to your liking ( more on that on the wiki page : init.txt configuration)
-5. now run the runner.jar - the files and directories needed will be created and the service should run now
 
-(to run this as an Deamon, go on the "run as Deamon" Wiki page)
+This will assure us that the service will later actually use the right Tool.
+
+4. configure the init.txt to your liking ( more on that on the wiki page : init.txt configuration)
+5. now run the runner-*.jar - the files and directories needed will be created and the service should run now
+( the name should look something like this : "runner-0.5-SNAPSHOT.jar" )
+
+(to run this Service as an Deamon, go on the "run as Deamon" Wiki page)
 
 if any problems occur, please contact me over my student mail : 
  - tino.geissler@htw-berlin.de
