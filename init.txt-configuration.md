@@ -9,7 +9,7 @@ On the first Line, we add `[init]`, so the Service actually knows it's a init Fi
 then we can just type away :
 variablename = value
 
-implemented for now (30.05.2020) : 
+implemented for now (03.06.2020) : 
 * logDefaultDir - the Path where the logs are saved 
 * mapsDefaultDir - the Path where the maps will be saved
 * ftpDefaultDir - the Path where the ftp poperties will be saved
