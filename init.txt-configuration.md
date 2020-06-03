@@ -20,6 +20,8 @@ implemented for now (30.05.2020) :
 * standardUserName - username for the ftp access 
 * standardUserPassword - password for the ftp access
 
+* logTerminalOutput - if the Logger should output to the Standard-Output as well as saving it in Files
+
 ***
 
 If you want to know more: 
