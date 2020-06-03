@@ -38,4 +38,9 @@ WantedBy=multi-user.target                                             # sets th
 cd /<from root ServicePath>
 java -jar runner-<current version>.jar > stdOutputtxt &> errOutput.txt
 ```
-12. 
+12. `sudo chmod +x startServer.sh`
+13. `sudo systemctl start ohdm_download.service`
+You know that this Command ran successfully,if nothing happens and your command line seems stuck, just exit it by pressing `ctl-c` and your service should run fine now
+
+if you want to know your service status, just type in\
+`sudo systemctl status ohdm_download.service`  
