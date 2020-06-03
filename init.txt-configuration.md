@@ -23,6 +23,7 @@ implemented for now (03.06.2020) :
 * standardUserPassword - password for the ftp access (no default)
 
 * logTerminalOutput - if the Logger should output to the Standard-Output as well as saving it in Files (default : false)
+* maxLogFileSize - defines the max Log File Size in **kb**  (default : 512)
 
 ***
 WARNING : standardUserName and standardUserPassword are necessary for the Service to work properly!
