@@ -16,7 +16,7 @@ after=network.target                                                   # to make
 
 [Service]                                                              # Service Header
 Type=forking                                                           # we need to set the type to forking, because we use Multi-Threading
-ExecStart=bash /<ServicePath>/startServer.sh                            # that's the script we are starting , more on that later
+ExecStart=bash /<ServicePath>/startServer.sh                           # that's the script we are starting , more on that later
 Restart=always                                                         # Configures whether the service shall be restarted when the service process exits, is killed, or a timeout is reached
 RestartSec=1                                                           # Configures the time to sleep before restarting a service
 User=<User>                                                            # setting the user name, under which it runs (has to be a real user name!!!)
