@@ -31,3 +31,6 @@ A Logger Directory should look somewhat similar to this :
 ### The Log File
 A Log File is ALWAYS and ONLY created in the "current-Day-Directory". A new Log File is created only if the Service was restared, or the last Log File exeeted the "maxLogFileSize", which is on default 512 kb 
 (more on that in the init.txt wiki Entry)
+
+A Log File Name should look somewhat similar to this :
+`LOG[09-55-01 MESZ].txt`
