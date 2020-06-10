@@ -9,7 +9,7 @@ On the first Line, we add `[init]`, so the Service actually knows it's a init Fi
 Then we can declare the values for the specific Variables
 variablename = value
 
-the ground rule for the whole init-System is: **"ONE LINE ONE VALUE"** ! everything after the "space" will be ignored
+the ground rule for the whole init-System is: **"ONE LINE ONE VALUE"** ! \everything after the first value will be ignored
 
 implemented for now (10.06.2020) : 
 * logDefaultDir - the Path where the logs are saved (default : log/)
