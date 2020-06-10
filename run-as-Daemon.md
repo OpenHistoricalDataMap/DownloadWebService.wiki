@@ -12,7 +12,7 @@ A Daemon/Service is a program that runs automatically when the computer is start
 ```
 [Unit]                                                                 # Unit header
 Description = OHDM Download Service for Android App                    # Description
-after=network.target                                                   # to make sure that the Service will always be started after network connections are available
+After=network.target                                                   # to make sure that the Service will always be started after network connections are available
 
 [Service]                                                              # Service Header
 Type=forking                                                           # we need to set the type to forking, because we use Multi-Threading
