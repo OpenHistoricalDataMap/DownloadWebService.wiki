@@ -24,6 +24,6 @@ This will assure us that the service will later actually use the right Tool.
 (to run this Service as an Deamon, go on the "run as Deamon" Wiki page : https://github.com/OpenHistoricalDataMap/DowloadWebService/wiki/run-as-Daemon )
 
 if any problems occur, please contact me over my student mail : 
- - tino.geissler@htw-berlin.de
+ - Tino.Geissler@student.htw-berlin.de
 
 thank you and have fun ^^
