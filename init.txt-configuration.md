@@ -9,9 +9,9 @@ On the first Line, we add `[init]`, so the Service actually knows it's a init Fi
 Then we can declare the values for the specific Variables
 variablename = value
 
-the ground rule for the whole System is: **"ONE LINE ONE VALUE"** ! everything after the value will be ignored
+the ground rule for the whole init-System is: **"ONE LINE ONE VALUE"** ! everything after the "space" will be ignored
 
-implemented for now (03.06.2020) : 
+implemented for now (10.06.2020) : 
 * logDefaultDir - the Path where the logs are saved (default : log/)
 * mapsDefaultDir - the Path where the maps will be saved (default : maps/)
 * sftpDefaultDir - the Path where the ftp poperties will be saved (default : sftp/)
@@ -25,6 +25,9 @@ implemented for now (03.06.2020) :
 * logTerminalOutput - if the Logger should output to the Standard-Output as well as saving it in Files (default : false)
 * maxLogFileSize - defines the max Log File Size in **kb**  (default : 512)
 
+* renderingParameterFilePath -  defines the Path, where the rendering parameters are saved (default : db_rendering.txt )
+* ohdmConverterFilePath - defines the Path, where the OHDMConverter.jar is located and named (default : OHDMConverter.jar)
+* jdbcDriverFilePath - defines the Path, where the Java Database Converter Driver is locaed and named ( default : postgresql-42.1.1.jar) [get the File here](https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/jdbc)
 ***
 WARNING : standardUserName and standardUserPassword are necessary for the Service to work properly!
 
