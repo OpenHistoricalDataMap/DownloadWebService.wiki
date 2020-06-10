@@ -6,7 +6,7 @@ A Daemon/Service is a program that runs automatically when the computer is start
 ### Set Up
 1. make sure your are able to use sudo!
 2. `cd /etc/systemd/system`
-3. `sudo touch ohdm_download.service` (here, we are namimng our Service)
+3. `sudo touch ohdm_download.service` (this will be our name of our Service)
 4. use your favourite file editor to edit the just created File (don't forget that we are in a System direcory, so we need to use sudo)
 
 5. Add the lines:
