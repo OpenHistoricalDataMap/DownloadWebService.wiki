@@ -17,5 +17,5 @@ osmosis usage:
 Then you can begin to convert your own map-files with:
 
 ```
-/opt/osmosis/bin/osmosis --rx file=path-to-osm-file.osm --mw file=destination-path-map-file.map
+/opt/osmosis/bin/osmosis --rx file=<path-to-osm-file.osm> --mw file=<destination-path-map-file.map>
 ```
