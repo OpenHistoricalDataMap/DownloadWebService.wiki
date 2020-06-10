@@ -1,13 +1,14 @@
-This Service is made with the Intention in mind, that it runs a long time. And the executing the jar File as a User means, that the Session, in which it has been started, needs to stay open. So If we don't want that, there are other ways to archive running it as long as the Server is actively running.
+This Service is made with the Intention in mind, that it runs a without any interruptions, and executing the jar File as a User means, that the Session, in which it has been started, needs to stay open. So If we don't want that, there are other ways to archive running jar Files, as long as the Server is active.
 
 ### The Daemon / Service
 A Daemon/Service is a program that runs automatically when the computer is started and waits in the background to do its job. A service usually has no graphical user interface. To set up our "Daemon" we're gonna use our "Init-System". In most Debian-based Systems, it's called "systemd".
 
 ### Set Up
-1. make sure you got are able to use sudo!
-2. `cd /etc/systemd/system``
-3. `touch ohdm_download.service` ("ohdm_download" is just the name, it is changeable)
-4. use your favourite file editor to edit the just created File (use sudo for that, since we are in a system directory)
+1. make sure your are able to use sudo!
+2. `cd /etc/systemd/system`
+3. `sudo touch ohdm_download.service` (here, we are namimng our Service)
+4. use your favourite file editor to edit the just created File (don't forget that we are in a System direcory, so we need to use sudo)
+
 5. Add the lines:
 ```
 [Unit]                                                                 # Unit header
