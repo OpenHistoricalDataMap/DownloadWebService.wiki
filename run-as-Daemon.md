@@ -36,7 +36,7 @@ WantedBy=multi-user.target                                             # sets th
 ```
 #!/bin/bash
 cd /<from root ServicePath>
-java -jar runner-<current version>.jar > stdOutputtxt &> errOutput.txt
+<java-jdk-path> -jar runner-<current version>.jar > stdOutputtxt &> errOutput.txt
 ```
 12. `sudo chmod +x startServer.sh`
 13. `sudo systemctl start ohdm_download.service`
