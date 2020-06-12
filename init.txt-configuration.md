@@ -12,10 +12,12 @@ variablename = value
 the ground rule for the whole init-System is: **"ONE LINE ONE VALUE"** !\
 everything after the first value will be ignored
 
-implemented for now (10.06.2020) : 
+implemented for now (12.06.2020) : 
 * logDefaultDir - the Path where the logs are saved (default : log/)
 * mapsDefaultDir - the Path where the maps will be saved (default : maps/)
 * sftpDefaultDir - the Path where the ftp poperties will be saved (default : sftp/)
+* msgPath - the Path where the temporary Controller Comunication Files will be saved (default : msgs/)
+* idSavePath - the Path where the ID Save File well be located/ hwere the IDs will be saved(default : ids/)
 
 * webPort - port where the web Service will be opened (default : 5001)
 * sftpPort - port where the ftp Service will be opened (default : 5002)
