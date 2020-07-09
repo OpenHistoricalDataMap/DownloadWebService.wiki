@@ -4,7 +4,7 @@ The Controller Endpoint is the only way to controll the Service and it's specifi
 
 Here is a Sequencediagram, which shows a Standart "Controller Procedure".
 
-![Standart "Controller Procedure"](F:\ProjectTemplates\OHDMDownloadService\doc\ControllerAnalysis.png)
+![](https://github.com/OpenHistoricalDataMap/DownloadWebService/blob/master/doc/ControllerAnalysis.png)
 
 ## Variables
 
