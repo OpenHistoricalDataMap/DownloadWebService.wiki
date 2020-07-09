@@ -1,5 +1,3 @@
-# The Controller Endpoint
-
 The Controller Endpoint is the only way to controll the Service and it's specific Modules. The Communication happens over SFTP.
 
 Here is a Sequencediagram, which shows a Standart "Controller Procedure".
