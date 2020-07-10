@@ -11,8 +11,6 @@ This is the Wiki Page for the OHDM Java Download Service. This Service currently
 
 ***
 
-What I am currently working on (State  : 30.05.2020) : 
-* currently writing the setup guide, user guide and documentation ( there exists one for each, but still isn't done ) 
-* the log function isn't implemented that well yet, there are still some bugs to fix ( but it's stable for now )
-* the usage of the the OHDMConverter isn't perfect
+What I am currently working on (State  : 10.07.2020) : 
+* currently writing tests 
 * there are always other things to do
