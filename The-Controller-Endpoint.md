@@ -1,6 +1,6 @@
-The Controller Endpoint is the only way to controll the Service and it's specific Modules. The Communication happens over SFTP.
+The Controller Endpoint is the only way to control the Service and it's specific Modules. The Communication happens over SFTP.
 
-Here is a Sequencediagram, which shows a Standart "Controller Procedure".
+Here is a Sequence-diagram, which shows a Standard "Controller Procedure".
 
 ![](https://github.com/OpenHistoricalDataMap/DownloadWebService/blob/master/doc/ControllerAnalysis.png)
 
