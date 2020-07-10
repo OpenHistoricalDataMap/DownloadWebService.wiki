@@ -17,7 +17,7 @@ Steps to set up the Service:
 This will assure us that the service will later actually use the right Tool.
 4. configure the init.txt to your liking ( more on that on the wiki page : init.txt configuration)
 5. now run the runner-*.jar - the files and directories needed will be created and the service should run now
-( the name should look something like this : "runner-0.5-SNAPSHOT.jar" )
+( the name should look something like this : "runner-0.9-SNAPSHOT.jar" )
 
 (to run this Service as an Deamon, go on the "run as Deamon" Wiki page : https://github.com/OpenHistoricalDataMap/DowloadWebService/wiki/run-as-Daemon)
 
