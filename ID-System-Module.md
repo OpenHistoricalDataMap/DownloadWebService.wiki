@@ -1,5 +1,3 @@
-# ID System Module
-
 Module manages IDs. It can create IDs and save them. 
 The ID System is not a Thread.
 
