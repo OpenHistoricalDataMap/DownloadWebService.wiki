@@ -6,6 +6,7 @@ DISCLAIMER : This Guide is build to show how to set-up the Service on an Debian 
 Before Setup:
 * make sure you have openjdk-11 installed (of course, later versions work fine too, but it's at least this)
 * make sure you have curl installed ( if not, it's easily available over the Advanced Packaging Tool (or short "apt"), just type `sudo apt install curl` )
+* (please make sure before, that your chosen Port is **not already in use or not open!!**)
 
 Steps to set up the Service:
 
