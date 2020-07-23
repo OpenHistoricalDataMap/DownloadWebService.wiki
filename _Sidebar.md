@@ -1,4 +1,5 @@
 * [Home](https://github.com/OpenHistoricalDataMap/DownloadWebService/wiki)
 * [Setup Guide](https://github.com/OpenHistoricalDataMap/DownloadWebService/wiki/Setup-Guide)
 * [Daemon Guide](https://github.com/OpenHistoricalDataMap/DownloadWebService/wiki/run-as-Daemon)
+* [The init file](https://github.com/OpenHistoricalDataMap/DownloadWebService/wiki/init.txt-configuration)
 * [Documentation](https://github.com/OpenHistoricalDataMap/DownloadWebService/wiki/Documentation)
