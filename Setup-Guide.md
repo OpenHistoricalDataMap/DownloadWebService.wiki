@@ -22,7 +22,7 @@ This will assure us that the service will use the right Tool.
 
 (to run this Service as an Deamon, go on the "run as Deamon" Wiki page : https://github.com/OpenHistoricalDataMap/DowloadWebService/wiki/run-as-Daemon)
 
-If the bash script, for any reason, does not run, go to [here](https://github.com/OpenHistoricalDataMap/DownloadWebService/wiki/Install-osm2map-manually)
+If the bash script, for any reason, can't be run, go to [here](https://github.com/OpenHistoricalDataMap/DownloadWebService/wiki/Install-osm2map-manually)
 
 if any problems occur, please contact me over my student mail : 
  - Tino.Geissler@student.htw-berlin.de
