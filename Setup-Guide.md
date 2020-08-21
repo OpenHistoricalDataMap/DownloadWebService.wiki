@@ -16,7 +16,7 @@ Steps to set up the Service:
 (since this script installs packages on your system, you need to run it with the prefix "sudo")
 ( if you want to know more about that : https://wiki.openstreetmap.org/wiki/Osmosis)
 This will assure us that the service will use the right Tool.
-4. configure the init.txt to your liking ( more on that on the wiki page : init.txt configuration)
+4. configure the init.txt to your liking ( more on that on the wiki page : [init.txt conf](https://github.com/OpenHistoricalDataMap/DownloadWebService/wiki/init.txt-configuration))
 5. now run the runner-*.jar - the files and directories needed will be created and the service should run now
 ( the name should look something like this : "runner-0.9-SNAPSHOT.jar" )
 
