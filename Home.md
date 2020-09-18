@@ -10,7 +10,3 @@ This is the Wiki Page for the OHDM Java Download Service. This Service currently
 5. Logs the whole process 
 
 ***
-
-What I am currently working on (State  : 10.07.2020) : 
-* currently writing tests 
-* there are always other things to do
