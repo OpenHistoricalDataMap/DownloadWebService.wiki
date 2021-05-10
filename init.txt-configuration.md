@@ -31,7 +31,7 @@ implemented for now (12.06.2020) :
 * renderingParameterFilePath -  defines the Path, where the rendering parameters are saved (default : db_rendering.txt )
 * ohdmConverterFilePath - defines the Path, where the OHDMConverter.jar is located and named (default : OHDMConverter.jar)
 * jdbcDriverFilePath - defines the Path, where the Java Database Converter Driver is locaed and named ( default : postgresql-42.1.1.jar) [get the File here](https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/jdbc)
-* javaJdkPath - defines the Path, where the jdk java file is located and named (systemwide shortcuts, like just using "java", works too)
+* javaJdkPath - defines the Path, where the jdk java file is located and named (PATH-shortcuts, like just using "java", works too)
 ***
 WARNING : standardUserName and standardUserPassword are necessary for the Service to work properly!
 
