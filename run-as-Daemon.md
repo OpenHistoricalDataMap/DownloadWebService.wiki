@@ -1,7 +1,7 @@
-This Service is made with the Intention in mind, that it runs without any interruptions, and executing the jar File as a User means, that the Session, in which it has been started, needs to stay open. So If we don't want that, there are other ways to archive running jar Files, as long as the Server is active.
+This Service is made with the Intention in mind, that it runs without any interruptions, but executing the jar File as a User means, that the Session, in which it has been started, needs to stay open. So since we don't want that, there are other ways to archive running jar Files, as long as the Server is active.
 
 ### The Daemon / Service
-A Daemon/Service is a program that runs automatically when the computer is started and waits in the background to do its job. A service usually has no graphical user interface. To set up our "Daemon" we're gonna use our "Init-System". In most Debian-based Systems, it's called "systemd".
+A Daemon/Service is a program that runs in the background without a needed User-Session to do its job. A service usually has no graphical user interface. To set up our "Daemon" we're gonna use our "Init-System". (In most Debian-based Systems, it's called "systemd".)
 
 ### Set Up
 1. make sure your are able to use sudo!
@@ -34,14 +34,14 @@ WantedBy=multi-user.target                                             # sets th
 9. create a new File by using `touch startServer.sh`
 10. use your favourite file editor to edit the just created File
 11. add the Lines :
-```
+```bash
 #!/bin/bash
 cd /<from root ServicePath>
 <java-jdk-path> -jar runner-<current version>.jar > stdOutputtxt &> errOutput.txt
 ```
 12. `sudo chmod +x startServer.sh`
 13. `sudo systemctl start ohdm_download.service`
-You know that this Command ran successfully,if nothing happens and your command line seems stuck, just exit it by pressing `ctl-c` and your service should run fine now
+You know that this Command ran successfully, if nothing happens and your command line seems stuck, just exit it by pressing `ctl-c` and your service should run fine now.
 
-if you want to know your service status, just type in\
+If you want to know your service status, just type in\
 `sudo systemctl status ohdm_download.service`  
