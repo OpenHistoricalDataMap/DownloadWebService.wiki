@@ -10,7 +10,7 @@ A Daemon/Service is a program that runs in the background without a needed User-
 4. use your favourite file editor to edit the just created File (don't forget that we are in a System direcory, so we need to use sudo)
 
 5. Add the lines:
-```
+```ini
 [Unit]                                                                 # Unit header
 Description = OHDM Download Service for Android App                    # Description
 After=network.target                                                   # to make sure that the Service will always be started after network connections are available
